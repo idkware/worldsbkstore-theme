@@ -119,7 +119,7 @@
             "heading": "UNDER €50",
             "text": "<p>Official caps and tees from every rider and team on the grid, plus the official SBK collection. Whoever they cheer for, we've got them covered.</p>",
             "button_label": "Shop gifts under €50",
-            "button_link": ""
+            "button_link": "shopify://collections/gifts-under-50"
           }
         },
         "row_kgiFD4": {
@@ -130,7 +130,7 @@
             "heading": "UNDER €100",
             "text": "<p>Hoodies, polos and sweatshirts from all WorldSBK teams and riders, plus official SBK merch. Dress like the paddock all winter long.</p>",
             "button_label": "Shop gifts under €100",
-            "button_link": ""
+            "button_link": "shopify://collections/gifts-under-100"
           }
         }
       },
