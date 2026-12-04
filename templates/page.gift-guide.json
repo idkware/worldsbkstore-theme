@@ -152,16 +152,22 @@
     "collection_list_L3mCAG": {
       "type": "collection-list",
       "blocks": {
+        "featured_collection_Wb7w4M": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "gifts-under-30"
+          }
+        },
         "featured_collection_DC3xiy": {
           "type": "featured_collection",
           "settings": {
-            "collection": ""
+            "collection": "gifts-under-50"
           }
         },
         "featured_collection_g49kVp": {
           "type": "featured_collection",
           "settings": {
-            "collection": ""
+            "collection": "gifts-under-100"
           }
         },
         "featured_collection_BnYBfP": {
@@ -172,6 +178,7 @@
         }
       },
       "block_order": [
+        "featured_collection_Wb7w4M",
         "featured_collection_DC3xiy",
         "featured_collection_g49kVp",
         "featured_collection_BnYBfP"
@@ -181,7 +188,7 @@
         "title": "Collections",
         "heading_size": "h1",
         "image_ratio": "square",
-        "columns_desktop": 3,
+        "columns_desktop": 4,
         "color_scheme": "",
         "show_view_all": false,
         "columns_mobile": "1",
